@@ -19,7 +19,7 @@ def main() -> None:
         if len(min_heap) > 3:
             heapq.heappop(min_heap)
 
-    top_3 = [(item, count) for count, item in sorted(min_heap, reverse=True)]
+    top_3 = [(item, count) for count, item in min_heap]
     print(top_3)
 
     for count, _ in top_3:
